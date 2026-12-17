@@ -1,7 +1,7 @@
 # Settings for Laravel Go
 
 <!-- crenspire:header -->
-[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-settings.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-settings) ![Laravel Go 0.3](https://img.shields.io/badge/Laravel%20Go-0.3-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-settings.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-settings) ![Laravel Go 0.4](https://img.shields.io/badge/Laravel%20Go-0.4-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Rust: [crenspire/laravel-rust-settings](https://github.com/crenspire/laravel-rust-settings).
 
@@ -11,7 +11,7 @@ Also available for Laravel Rust: [crenspire/laravel-rust-settings](https://githu
 Typed, database-backed application settings for [Laravel Go](https://go.laravel.com), in the spirit of [spatie/laravel-settings](https://github.com/spatie/laravel-settings). Each group of settings is a Go struct; each field is one row in a `settings` table, stored as JSON.
 
 > [!WARNING]
-> This package targets Laravel Go **v0.3.0**, which is a 0.x beta. It may break with framework releases until Laravel Go reaches 1.0.
+> This package targets Laravel Go **v0.4.0**, which is a 0.x beta. It may break with framework releases until Laravel Go reaches 1.0.
 
 - [Installation](#installation)
 - [Configuration](#configuration)
